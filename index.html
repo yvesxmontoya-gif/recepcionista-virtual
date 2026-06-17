@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinica Santa Maria - Recepcionista Virtual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <div class="logo">🏥</div>
+            <h1>Clinica Santa Maria</h1>
+            <p>Atencion medica de calidad en Managua, Nicaragua</p>
+            <div class="info-cards">
+                <div class="card">Lun-Vie 7am - 6pm | Sab 7am - 12pm</div>
+                <div class="card">Managua, Nicaragua</div>
+                <div class="card">+505 2222-3333</div>
+            </div>
+        </div>
+    </div>
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header" onclick="toggleChat()">
+            <div class="chat-header-info">
+                <div class="avatar">👩‍⚕️</div>
+                <div>
+                    <strong>Recepcionista Virtual</strong>
+                    <span class="status">En linea</span>
+                </div>
+            </div>
+            <span class="toggle-btn" id="toggleBtn">▼</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="messages" id="messages"></div>
+            <div class="chat-input">
+                <input type="text" id="userInput" placeholder="Escribe tu mensaje..." onkeypress="handleKey(event)">
+                <button onclick="sendMessage()">Enviar</button>
+            </div>
+        </div>
+    </div>
+    <script src="config.js"></script>
+    <script src="bot.js"></script>
+</body>
+</html>
